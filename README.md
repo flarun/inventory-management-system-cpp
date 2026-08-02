@@ -1,2 +1,0 @@
-# inventory-management-system-cpp
-
