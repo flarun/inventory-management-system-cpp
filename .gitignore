@@ -399,3 +399,29 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+/.vs/
+/x64/
+/Debug/
+/Release/
+*.user
+
+# Ignore the entire vcpkg package manager downloads folder
+vcpkg_installed/
+vcpkg/
+
+# Ignore Visual Studio compiler junk and cache folders
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.aps
+*.pdb
+*.opendb
+*.db
+
+# Ignore build artifacts if CMake ran in the background
+build/
+CMakeFiles/
+CMakeCache.txt
