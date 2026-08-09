@@ -147,9 +147,6 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="structure.txt" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="Inventory.hpp" />
     <ClInclude Include="Item.hpp" />
   </ItemGroup>

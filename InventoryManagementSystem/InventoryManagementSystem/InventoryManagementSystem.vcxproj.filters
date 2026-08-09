@@ -26,9 +26,6 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="structure.txt" />
-  </ItemGroup>
-  <ItemGroup>
     <ClInclude Include="Item.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
